@@ -1,0 +1,196 @@
+:root {
+  --background: #0d1117;
+  --surface: #161b22;
+  --text: #e6edf3;
+  --plum: #34132d;
+  --lilac: #c4b5fd;
+  --pink: #e87fb1;
+  --success: #3fb950;
+  --error: #f85149;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.game {
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  color: var(--pink);
+}
+
+.intro {
+  color: var(--lilac);
+}
+
+.phase {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+}
+
+.phase h2 {
+  font-size: 1.2rem;
+}
+
+.phase span {
+  color: var(--lilac);
+  white-space: nowrap;
+}
+
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  background: var(--surface);
+  border: 2px solid var(--lilac);
+  border-radius: 12px;
+  text-align: left;
+}
+
+.step.is-right {
+  border-color: var(--success);
+}
+
+.step.is-wrong {
+  border-color: var(--error);
+}
+
+.step-number {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--lilac);
+  color: var(--plum);
+  font-weight: bold;
+}
+
+.step-text {
+  flex: 1;
+}
+
+.step-result {
+  font-size: 0.8rem;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.3;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
+
+.move {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--lilac);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--lilac);
+}
+
+.feedback {
+  min-height: 1.4em;
+}
+
+.action {
+  min-width: 200px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 24px;
+  background: var(--pink);
+  color: var(--plum);
+  font-weight: bold;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.result {
+  margin-top: 32px;
+  padding: 24px 16px;
+  background: var(--surface);
+  border: 2px solid var(--lilac);
+  border-radius: 12px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.secondary {
+  border: 2px solid var(--pink);
+  background: transparent;
+  color: var(--pink);
+}
+
+.home {
+  display: inline-block;
+  margin-top: 12px;
+  border: 2px solid var(--lilac);
+  color: var(--lilac);
+  background: transparent;
+  text-decoration: none;
+}
+
+.review-card {
+  margin-bottom: 12px;
+  padding: 4px 16px;
+  background: var(--surface);
+  border: 2px solid var(--lilac);
+  border-radius: 12px;
+  text-align: left;
+}
+
+.review-card h3 {
+  color: var(--lilac);
+  font-size: 1rem;
+}
+
+.review-card li {
+  margin-bottom: 6px;
+}
+
+.back {
+  display: block;
+  margin-top: 24px;
+  color: var(--lilac);
+}

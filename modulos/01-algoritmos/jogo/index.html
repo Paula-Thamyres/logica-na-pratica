@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monte o algoritmo | Lógica na prática</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>Monte o algoritmo</h1>
+    <section id="play-screen">
+      <p class="intro">Use as setas para colocar os passos na ordem certa.</p>
+      <header class="phase">
+        <h2 id="phase-title"></h2>
+        <span id="phase-counter"></span>
+      </header>
+      <ol id="step-list" class="steps"></ol>
+      <p id="feedback" class="feedback" role="status"></p>
+      <button id="action" class="action" type="button">Conferir</button>
+    </section>
+    <section id="result-screen" class="result" hidden>
+      <h2 id="result-title" tabindex="-1">Parabéns, você completou o jogo!</h2>
+      <p id="score"></p>
+      <p>Continue estudando!</p>
+      <div class="buttons">
+        <button id="restart" class="action" type="button">Jogar novamente</button>
+        <button id="show-review" class="action secondary" type="button">Revisar</button>
+      </div>
+      <a class="action home" href="https://github.com/Paula-Thamyres/logica-na-pratica">Voltar à página inicial</a>
+    </section>
+    <section id="review-screen" hidden>
+      <h2 id="review-title" tabindex="-1">Sequências certas</h2>
+      <div id="review-list"></div>
+      <button id="close-review" class="action" type="button">Voltar ao resultado</button>
+    </section>
+    <noscript><p>Ative o JavaScript do navegador para jogar.</p></noscript>
+    <a class="back" href="https://github.com/Paula-Thamyres/logica-na-pratica/tree/main/modulos/01-algoritmos">Voltar para a explicação</a>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
