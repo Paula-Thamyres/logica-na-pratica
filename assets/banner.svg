@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 130" width="1360" height="260" role="img" aria-label="Lógica na prática: entenda, pratique e jogue">
+  <defs><linearGradient id="fundo"><stop offset="0" stop-color="#FBD5E8"/><stop offset="1" stop-color="#DDD3FA"/></linearGradient></defs>
+  <rect width="680" height="130" fill="url(#fundo)"/>
+  <text x="36" y="62" font-family="Georgia, serif" font-weight="700" font-size="38" fill="#4A1740">Lógica na prática</text>
+  <text x="38" y="92" font-family="Arial, sans-serif" font-size="16" fill="#6D2F5C">Entenda, pratique e jogue</text>
+  <path d="M500 90L545 45L595 85L645 38" fill="none" stroke="#8E7FB0" stroke-width="4"/>
+  <circle cx="500" cy="90" r="17" fill="#DB2777" stroke="#DB2777" stroke-width="3"/>
+  <text x="500" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#FFFFFF">01</text>
+  <circle cx="545" cy="45" r="17" fill="#FFFFFF" stroke="#DB2777" stroke-width="3"/>
+  <text x="545" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4A1740">02</text>
+  <circle cx="595" cy="85" r="17" fill="#FFFFFF" stroke="#DB2777" stroke-width="3"/>
+  <text x="595" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4A1740">03</text>
+  <circle cx="645" cy="38" r="17" fill="#FFFFFF" stroke="#DB2777" stroke-width="3"/>
+  <text x="645" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4A1740">04</text>
+  <rect y="122" width="680" height="8" fill="#DB2777"/>
+</svg>
