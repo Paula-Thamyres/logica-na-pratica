@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 474 48" width="474" height="48" role="img" aria-label="Entrada: água e pó. Processamento: ferver e coar. Saída: café pronto">
+  <rect x="2" y="2" width="150" height="44" rx="8" fill="#FBD5E8" stroke="#E87FB1" stroke-width="1.5"/>
+  <text x="77" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#34132D">Entrada</text>
+  <text x="77" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#34132D">água e pó</text>
+  <rect x="162" y="2" width="150" height="44" rx="8" fill="#F2D4EC" stroke="#E87FB1" stroke-width="1.5"/>
+  <text x="237" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#34132D">Processamento</text>
+  <text x="237" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#34132D">ferver e coar</text>
+  <rect x="322" y="2" width="150" height="44" rx="8" fill="#DDD3FA" stroke="#E87FB1" stroke-width="1.5"/>
+  <text x="397" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#34132D">Saída</text>
+  <text x="397" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#34132D">café pronto</text>
+</svg>
