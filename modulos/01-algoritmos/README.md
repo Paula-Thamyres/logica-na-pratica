@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Módulo 01: Algoritmos" width="100%">
+﻿<img src="assets/banner.svg" alt="Módulo 01: Algoritmos" width="100%">
 
 ## <img src="assets/titulo-o-que-e.svg" alt="O que é um algoritmo">
 
@@ -91,3 +91,7 @@ Para testar, aperte F12 no navegador, abra a aba Console, cole o código e apert
 - **Trocar a ordem:** servir antes de coar.
 - **Dar uma instrução vaga:** "prepare o café" não diz o que fazer.
 - **Não prever o fim:** repetir um passo sem dizer quando parar.
+
+<br>
+
+<p align="center"><a href="exercicios.md"><img src="assets/botao-exercicios.svg" alt="Ir para os exercícios"></a></p>
