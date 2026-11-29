@@ -94,4 +94,7 @@ Para testar, aperte F12 no navegador, abra a aba Console, cole o código e apert
 
 <br>
 
-<p align="center"><a href="exercicios.md"><img src="assets/botao-exercicios.svg" alt="Ir para os exercícios"></a></p>
+<p align="center">
+  <a href="exercicios.md"><img src="assets/botao-exercicios.svg" alt="Ir para os exercícios"></a>
+  <a href="https://paula-thamyres.github.io/logica-na-pratica/modulos/01-algoritmos/jogo/"><img src="assets/botao-jogar.svg" alt="Jogar agora"></a>
+</p>
