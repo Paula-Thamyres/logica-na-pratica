@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 60" width="680" height="60" role="img" aria-label="Exercício 2: Par ou ímpar: crie uma variável numero e mostre se ele é par ou ímpar.">
+  <rect x="1" y="10" width="678" height="48" rx="10" fill="#161B22" stroke="#C4B5FD" stroke-width="1"/>
+  <rect x="16" y="1" width="88" height="19" rx="9.5" fill="#C4B5FD"/>
+  <text x="60" y="14.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#34132D">Exercício 2</text>
+  <text x="20" y="40" font-family="Arial, sans-serif" font-size="13.5" fill="#E6EDF3">Par ou ímpar: crie uma variável numero e mostre se ele é par ou ímpar.</text>
+</svg>
