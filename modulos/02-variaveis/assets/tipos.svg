@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 474 48" width="474" height="48" role="img" aria-label="Texto, como Ana. Número, como 21 ou 7.5. Booleano, true ou false">
+  <rect x="2" y="2" width="150" height="44" rx="8" fill="#FBD5E8" stroke="#E87FB1" stroke-width="1.5"/>
+  <text x="77" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#34132D">Texto</text>
+  <text x="77" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#34132D">"Ana"</text>
+  <rect x="162" y="2" width="150" height="44" rx="8" fill="#F2D4EC" stroke="#E87FB1" stroke-width="1.5"/>
+  <text x="237" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#34132D">Número</text>
+  <text x="237" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#34132D">21 ou 7.5</text>
+  <rect x="322" y="2" width="150" height="44" rx="8" fill="#DDD3FA" stroke="#E87FB1" stroke-width="1.5"/>
+  <text x="397" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#34132D">Booleano</text>
+  <text x="397" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#34132D">true ou false</text>
+</svg>
