@@ -4,7 +4,7 @@ Tente responder antes de abrir a pista ou a solução. Você pode escrever no pa
 
 ## <img src="assets/titulo-facil.svg" alt="Fácil">
 
-<img src="assets/exercicio-1.svg" alt="Exercício 1: Crie variáveis com um nome e uma idade e mostre as duas no console." width="100%">
+<img src="assets/exercicio-1.svg" alt="Exercício 1: Crie variáveis com um nome e uma idade e mostre as duas no console.">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -29,7 +29,7 @@ Use o seu nome e a sua idade, se quiser.
 
 <br>
 
-<img src="assets/exercicio-2.svg" alt="Exercício 2: Qual é o tipo de cada valor: &quot;10&quot;, 10 e false?" width="100%">
+<img src="assets/exercicio-2.svg" alt="Exercício 2: Qual é o tipo de cada valor: &quot;10&quot;, 10 e false?">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -51,7 +51,7 @@ Repare nas aspas.
 
 ## <img src="assets/titulo-medio.svg" alt="Médio">
 
-<img src="assets/exercicio-3.svg" alt="Exercício 3: Um caderno custa 12.5 e você vai comprar 3. Calcule o total e mostre no console." width="100%">
+<img src="assets/exercicio-3.svg" alt="Exercício 3: Um caderno custa 12.5 e você vai comprar 3. Calcule o total e mostre no console.">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -75,7 +75,7 @@ console.log(total); // 37.5
 
 <br>
 
-<img src="assets/exercicio-4.svg" alt="Exercício 4: Encontre o erro neste código: const saldo = 50; saldo = saldo + 20; console.log(saldo);" width="100%">
+<img src="assets/exercicio-4.svg" alt="Exercício 4: Encontre o erro neste código: const saldo = 50; saldo = saldo + 20; console.log(saldo);">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -101,7 +101,7 @@ console.log(saldo); // 70
 
 ## <img src="assets/titulo-desafio.svg" alt="Desafio">
 
-<img src="assets/exercicio-5.svg" alt="Exercício 5: Faça o teste de mesa. O que aparece no console? let a = 8; let b = 3; a = a - b; b = a * 2; console.log(a, b);" width="100%">
+<img src="assets/exercicio-5.svg" alt="Exercício 5: Faça o teste de mesa. O que aparece no console? let a = 8; let b = 3; a = a - b; b = a * 2; console.log(a, b);">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -125,7 +125,7 @@ Anote o valor de `a` e de `b` depois de cada linha.
 
 <br>
 
-<img src="assets/exercicio-6.svg" alt="Exercício 6: Troque os valores: no final, a deve valer 2 e b deve valer 1. let a = 1; let b = 2;" width="100%">
+<img src="assets/exercicio-6.svg" alt="Exercício 6: Troque os valores: no final, a deve valer 2 e b deve valer 1. let a = 1; let b = 2;">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
