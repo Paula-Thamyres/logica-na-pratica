@@ -108,3 +108,7 @@ Em `pontos = pontos + 5`, o sinal `=` não quer dizer "é igual". Primeiro o pro
 - **Confundir `=` com `===`:** o primeiro guarda um valor, o segundo compara.
 - **Usar vírgula no número:** escreva `7.5`, e não `7,5`.
 - **Esquecer as aspas:** sem elas, o JavaScript entende o texto como nome de variável.
+
+<br>
+
+<p align="center"><a href="exercicios.md"><img src="assets/botao-exercicios.svg" alt="Ir para os exercícios"></a></p>
