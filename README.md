@@ -6,6 +6,10 @@ Um lugar para aprender lógica de programação do começo, um assunto por vez. 
 
 ![Trilha com 12 módulos](assets/trilha.svg)
 
+<br>
+
+<p align="center"><a href="modulos/01-algoritmos/README.md"><img src="assets/cartao-modulo-01.svg" alt="Módulo 01: Algoritmos. Começar"></a></p>
+
 ## Como estudar
 
 ![Como estudar: leia, pratique até acertar, jogue e avance](assets/como-estudar.svg)

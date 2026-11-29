@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 564 92" width="564" height="92" role="img" aria-label="Módulo 01, Algoritmos: explicação, exercícios e jogo. Começar">
+  <rect x="2" y="2" width="560" height="88" rx="14" fill="#161B22" stroke="#C4B5FD" stroke-width="2"/>
+  <circle cx="50" cy="46" r="24" fill="#EC4899"/>
+  <text x="50" y="51" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">01</text>
+  <text x="92" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#E6EDF3">Algoritmos</text>
+  <text x="92" y="64" font-family="Arial, sans-serif" font-size="13" fill="#C4B5FD">Explicação, exercícios e jogo</text>
+  <rect x="382" y="29" width="156" height="34" rx="17" fill="#E87FB1"/>
+  <text x="460" y="51" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#34132D">Começar</text>
+</svg>
