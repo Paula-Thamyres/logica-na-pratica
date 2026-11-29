@@ -231,3 +231,7 @@ O ternário é muito usado para trocar textos na tela, como "Ligado" e "Desligad
 - **Errar a ordem no `else if`:** comece pela condição mais específica.
 - **Esquecer o `break`:** o `switch` continua e executa o caso de baixo.
 - **Repetir a variável pela metade:** escreva `nota >= 5 && nota < 7`, e não `nota >= 5 && < 7`.
+
+<br>
+
+<p align="center"><a href="exercicios.md"><img src="assets/botao-exercicios.svg" alt="Ir para os exercícios"></a></p>
