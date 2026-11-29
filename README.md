@@ -10,6 +10,8 @@ Um lugar para aprender lógica de programação do começo, um assunto por vez. 
 
 <p align="center"><a href="modulos/01-algoritmos/README.md"><img src="assets/cartao-modulo-01.svg" alt="Módulo 01: Algoritmos. Começar"></a></p>
 
+<p align="center"><a href="modulos/02-variaveis/README.md"><img src="assets/cartao-modulo-02.svg" alt="Módulo 02: Variáveis, tipos e operadores. Começar"></a></p>
+
 ## Como estudar
 
 ![Como estudar: leia, pratique até acertar, jogue e avance](assets/como-estudar.svg)
