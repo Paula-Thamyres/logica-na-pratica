@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 38" width="168" height="38" role="img" aria-label="Ver solução">
-  <rect x="2" y="2" width="164" height="34" rx="10" fill="#161B22" stroke="#E87FB1" stroke-width="2"/>
-  <path d="M19 19l5 5 9-10" fill="none" stroke="#E87FB1" stroke-width="2.5"/>
-  <text x="96" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#E6EDF3">Ver solução</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 28" width="128" height="28" role="img" aria-label="Ver solução">
+  <rect x="1" y="1" width="126" height="26" rx="8" fill="#161B22" stroke="#E87FB1" stroke-width="1"/>
+  <path d="M13 14l4 4 7-8" fill="none" stroke="#E87FB1" stroke-width="1.4"/>
+  <text x="73" y="18" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#E6EDF3">Ver solução</text>
 </svg>

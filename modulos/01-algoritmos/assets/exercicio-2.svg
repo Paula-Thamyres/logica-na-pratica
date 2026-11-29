@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 258" width="680" height="258" role="img" aria-label="Exercício 2: Encontre o erro neste algoritmo: 1. Ferver a água. 2. Colocar o filtro no coador. 3. Despejar a água no filtro. 4. Colocar o pó no filtro. 5. Servir o café.">
-  <rect x="2" y="16" width="676" height="212" rx="12" fill="#161B22" stroke="#C4B5FD" stroke-width="2"/>
-  <rect x="22" y="3" width="130" height="28" rx="14" fill="#C4B5FD"/>
-  <text x="87" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#34132D">Exercício 2</text>
-  <text x="24" y="62" font-family="Arial, sans-serif" font-size="15" fill="#E6EDF3">Encontre o erro neste algoritmo:</text>
-  <text x="24" y="90" font-family="Arial, sans-serif" font-size="15" fill="#E6EDF3">1. Ferver a água.</text>
-  <text x="24" y="118" font-family="Arial, sans-serif" font-size="15" fill="#E6EDF3">2. Colocar o filtro no coador.</text>
-  <text x="24" y="146" font-family="Arial, sans-serif" font-size="15" fill="#E6EDF3">3. Despejar a água no filtro.</text>
-  <text x="24" y="174" font-family="Arial, sans-serif" font-size="15" fill="#E6EDF3">4. Colocar o pó no filtro.</text>
-  <text x="24" y="202" font-family="Arial, sans-serif" font-size="15" fill="#E6EDF3">5. Servir o café.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 160" width="680" height="160" role="img" aria-label="Exercício 2: Encontre o erro neste algoritmo: 1. Ferver a água. 2. Colocar o filtro no coador. 3. Despejar a água no filtro. 4. Colocar o pó no filtro. 5. Servir o café.">
+  <rect x="1" y="10" width="678" height="148" rx="10" fill="#161B22" stroke="#C4B5FD" stroke-width="1"/>
+  <rect x="16" y="1" width="88" height="19" rx="9.5" fill="#C4B5FD"/>
+  <text x="60" y="14.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#34132D">Exercício 2</text>
+  <text x="20" y="40" font-family="Arial, sans-serif" font-size="13.5" fill="#E6EDF3">Encontre o erro neste algoritmo:</text>
+  <text x="20" y="60" font-family="Arial, sans-serif" font-size="13.5" fill="#E6EDF3">1. Ferver a água.</text>
+  <text x="20" y="80" font-family="Arial, sans-serif" font-size="13.5" fill="#E6EDF3">2. Colocar o filtro no coador.</text>
+  <text x="20" y="100" font-family="Arial, sans-serif" font-size="13.5" fill="#E6EDF3">3. Despejar a água no filtro.</text>
+  <text x="20" y="120" font-family="Arial, sans-serif" font-size="13.5" fill="#E6EDF3">4. Colocar o pó no filtro.</text>
+  <text x="20" y="140" font-family="Arial, sans-serif" font-size="13.5" fill="#E6EDF3">5. Servir o café.</text>
 </svg>

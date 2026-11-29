@@ -4,7 +4,7 @@ Tente responder antes de abrir a pista ou a solução. Você pode escrever no pa
 
 ## <img src="assets/titulo-facil.svg" alt="Fácil">
 
-<img src="assets/exercicio-1.svg" alt="Exercício 1: Escreva os passos para escovar os dentes." width="100%">
+<img src="assets/exercicio-1.svg" alt="Exercício 1: Escreva os passos para escovar os dentes.">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -28,7 +28,7 @@ Outras respostas valem, se a ordem fizer sentido.
 
 <br>
 
-<img src="assets/exercicio-2.svg" alt="Exercício 2: Encontre o erro neste algoritmo: 1. Ferver a água. 2. Colocar o filtro no coador. 3. Despejar a água no filtro. 4. Colocar o pó no filtro. 5. Servir o café." width="100%">
+<img src="assets/exercicio-2.svg" alt="Exercício 2: Encontre o erro neste algoritmo: 1. Ferver a água. 2. Colocar o filtro no coador. 3. Despejar a água no filtro. 4. Colocar o pó no filtro. 5. Servir o café.">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -48,7 +48,7 @@ Os passos 3 e 4 estão trocados. O pó vai no filtro antes de despejar a água.
 
 ## <img src="assets/titulo-medio.svg" alt="Médio">
 
-<img src="assets/exercicio-3.svg" alt="Exercício 3: Coloque em ordem: atravessar, olhar para os dois lados, parar na calçada, esperar o sinal de pedestre abrir." width="100%">
+<img src="assets/exercicio-3.svg" alt="Exercício 3: Coloque em ordem: atravessar, olhar para os dois lados, parar na calçada, esperar o sinal de pedestre abrir.">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -69,7 +69,7 @@ O que mantém você em segurança vem antes de pisar na rua.
 
 <br>
 
-<img src="assets/exercicio-4.svg" alt="Exercício 4: Um programa calcula a média de duas notas. Qual é a entrada, o processamento e a saída?" width="100%">
+<img src="assets/exercicio-4.svg" alt="Exercício 4: Um programa calcula a média de duas notas. Qual é a entrada, o processamento e a saída?">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -91,7 +91,7 @@ Separe o que ele recebe, a conta que faz e o que mostra no final.
 
 ## <img src="assets/titulo-desafio.svg" alt="Desafio">
 
-<img src="assets/exercicio-5.svg" alt="Exercício 5: Ensine um robô a fazer um sanduíche de queijo." width="100%">
+<img src="assets/exercicio-5.svg" alt="Exercício 5: Ensine um robô a fazer um sanduíche de queijo.">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
@@ -115,7 +115,7 @@ Esta é uma solução possível.
 
 <br>
 
-<img src="assets/exercicio-6.svg" alt="Exercício 6: Use console.log para mostrar, em ordem, os passos para lavar as mãos." width="100%">
+<img src="assets/exercicio-6.svg" alt="Exercício 6: Use console.log para mostrar, em ordem, os passos para lavar as mãos.">
 
 <details>
 <summary><picture><img src="assets/botao-pista.svg" alt="Ver pista" align="middle"></picture></summary>
