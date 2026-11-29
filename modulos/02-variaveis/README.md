@@ -111,4 +111,7 @@ Em `pontos = pontos + 5`, o sinal `=` não quer dizer "é igual". Primeiro o pro
 
 <br>
 
-<p align="center"><a href="exercicios.md"><img src="assets/botao-exercicios.svg" alt="Ir para os exercícios"></a></p>
+<p align="center">
+  <a href="exercicios.md"><img src="assets/botao-exercicios.svg" alt="Ir para os exercícios"></a>
+  <a href="https://paula-thamyres.github.io/logica-na-pratica/modulos/02-variaveis/jogo/"><img src="assets/botao-jogar.svg" alt="Jogar agora"></a>
+</p>
