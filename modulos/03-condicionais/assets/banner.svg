@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 110" width="680" height="110" role="img" aria-label="Módulo 03: Estruturas condicionais">
+  <defs><linearGradient id="fundo"><stop offset="0" stop-color="#FBD5E8"/><stop offset="1" stop-color="#DDD3FA"/></linearGradient></defs>
+  <rect width="680" height="110" fill="url(#fundo)"/>
+  <text x="36" y="40" font-family="Arial, sans-serif" font-size="15" fill="#6D2F5C">Módulo 03</text>
+  <text x="36" y="76" font-family="Georgia, serif" font-weight="700" font-size="22" fill="#4A1740">Estruturas condicionais</text>
+  <circle cx="620" cy="52" r="28" fill="#DB2777"/>
+  <text x="620" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#FFFFFF">03</text>
+  <rect y="102" width="680" height="8" fill="#DB2777"/>
+</svg>
