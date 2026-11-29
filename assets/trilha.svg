@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="1360" height="660" role="img" aria-label="Trilha: 01 Algoritmos, 02 Variáveis, tipos, operadores e teste de mesa, 03 Estruturas condicionais, 04 Estruturas de repetição, 05 Funções, 06 Textos (strings), 07 Arrays: vetores e matrizes, 08 Objetos, 09 Busca: menor valor e busca binária, 10 Ordenação: seleção e outros métodos, 11 Recursão, 12 Projeto final">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="1360" height="660" role="img" aria-label="Trilha: 01 Algoritmos (concluído), 02 Variáveis, tipos, operadores e teste de mesa, 03 Estruturas condicionais, 04 Estruturas de repetição, 05 Funções, 06 Textos (strings), 07 Arrays: vetores e matrizes, 08 Objetos, 09 Busca: menor valor e busca binária, 10 Ordenação: seleção e outros métodos, 11 Recursão, 12 Projeto final">
   <rect width="680" height="330" rx="12" fill="#0D1117"/>
   <path d="M100 50H620Q660 50 660 100T620 150H60Q20 150 20 200T60 250H580" fill="none" stroke="#8E7FB0" stroke-width="4" stroke-dasharray="10 8"/>
-  <circle cx="100" cy="50" r="19" fill="#EC4899" stroke="#EC4899" stroke-width="3"/>
+  <circle cx="100" cy="50" r="19" fill="#34132D" stroke="#EC4899" stroke-width="3"/>
   <text x="100" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#FFFFFF">01</text>
+  <circle cx="116" cy="34" r="9" fill="#C4B5FD" stroke="#0D1117" stroke-width="2"/><path d="M112 34l2.5 2.5 5-5.5" fill="none" stroke="#34132D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="100" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#FFFFFF">Algoritmos</text>
-  <circle cx="260" cy="50" r="19" fill="#34132D" stroke="#EC4899" stroke-width="3"/>
+  <circle cx="260" cy="50" r="19" fill="#EC4899" stroke="#EC4899" stroke-width="3"/>
   <text x="260" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#FFFFFF">02</text>
   <text x="260" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#FFFFFF">Variáveis, tipos,</text>
   <text x="260" y="103" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#FFFFFF">operadores e teste de mesa</text>
