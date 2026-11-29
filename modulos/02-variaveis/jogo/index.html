@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Variáveis em jogo | Lógica na prática</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <div class="editor-bar" aria-hidden="true">
+      <i></i><i></i><i></i>
+      <span id="file-name">variaveis.js</span>
+    </div>
+
+    <form id="play-screen" novalidate>
+      <h1 id="phase-title"></h1>
+      <p id="counter" class="counter"></p>
+      <div id="progress" class="progress" aria-hidden="true"></div>
+      <p id="question" class="question"></p>
+      <div id="board"></div>
+      <p id="feedback" class="feedback" role="status"></p>
+      <button id="action" class="action" type="submit">Conferir</button>
+    </form>
+
+    <section id="result-screen" hidden>
+      <h2 id="result-title" tabindex="-1">Parabéns, você completou o jogo!</h2>
+      <p id="score"></p>
+      <p>Continue estudando!</p>
+      <div class="buttons">
+        <button id="restart" class="action" type="button">Jogar novamente</button>
+        <button id="show-review" class="action secondary" type="button">Revisar</button>
+      </div>
+      <a class="action home" href="https://github.com/Paula-Thamyres/logica-na-pratica">Voltar à página inicial</a>
+    </section>
+
+    <section id="review-screen" hidden>
+      <h2 id="review-title" tabindex="-1">Respostas certas</h2>
+      <div id="review-list"></div>
+      <button id="close-review" class="action" type="button">Voltar ao resultado</button>
+    </section>
+
+    <noscript><p>Ative o JavaScript do navegador para jogar.</p></noscript>
+    <a class="back" href="https://github.com/Paula-Thamyres/logica-na-pratica/tree/main/modulos/02-variaveis">Voltar para a explicação</a>
+  </main>
+  <script src="challenges.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
